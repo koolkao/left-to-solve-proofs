@@ -18,12 +18,12 @@ Every archived proof file comes from a merged Left to Solve pull request authore
 #2827, #3019, #3026) and the proofs that build on randyxian08's port of de Boor–Pinkus (#1597,
 #1638, #1708, #1709, #1712, #1714, #1750, #1752, #1754) are left out.
 
-**Before publishing:** the MathOverflow 10799 proof contains about 75 lines from Genbox's Left to
-Solve PR #341, for which no licence has been granted (see `NOTICE`). Either obtain Genbox's
-permission or remove `lefttosolve/complete/mo-10799-weak-kahn-kalai/` (and the
-matching entry of left-to-solve-palomar) first. Two partial results are steps of reductions by dk8827
-(PRs #2099 and #3051); those reductions are not included, and `lefttosolve/scripts/prepare.sh` downloads
-them (with fixed checksums) into the build directory only when `FETCH_UPSTREAM_REDUCTIONS=1` is set;
+The MathOverflow 10799 proof (Left to Solve PR #1352, weak Kahn–Kalai) is withheld for now: it
+contains about 75 lines from Genbox's Left to Solve PR #341, which has no licence, so it cannot be
+relicensed here. PR #1352 credited that reuse.
+
+Two partial results are steps of reductions by dk8827 (PRs #2099 and #3051); those reductions are
+not included, and `lefttosolve/scripts/prepare.sh` downloads them (with fixed checksums) into the build directory only when `FETCH_UPSTREAM_REDUCTIONS=1` is set;
 without them, `scripts/check.sh` cannot compile those two steps.
 
 ## Use of AI
@@ -55,10 +55,9 @@ was checked again for this repository as described below.
 | `Erdos1129.erdos_1129.variants.free_nodes_not_unique` | #1047 | axioms `propext, Classical.choice, Quot.sound` | `palomar/erdos-1129-free-nodes-not-unique` |
 | `Erdos1130.erdos_1130.variants.erdos_sqrt` (Υ < √n) | #981 | axioms `propext, Classical.choice, Quot.sound` | `palomar/erdos-1130-erdos-sqrt` |
 | `Erdos1044.erdos_1044.variants.fixed_degree_of_le_two` | #3188 | axioms `propext, Classical.choice, Quot.sound` | `palomar/erdos-1044-fixed-degree-of-le-two` |
-| `Mathoverflow10799.mathoverflow_10799.variants.weak_kahn_kalai` | #1352 | axioms `propext, Classical.choice, Quot.sound` | `palomar/mo-10799-weak-kahn-kalai` (see `NOTICE`) |
 | `Mathoverflow339137.mathoverflow_339137_probabilistic` | #504 | axioms `propext, Classical.choice, Quot.sound` | not ported (a warm-up result) |
 
-All eight ported entries build, and `lake comparator` accepts each of them (see the README of
+All seven ported entries build, and `lake comparator` accepts each of them (see the README of
 left-to-solve-palomar).
 
 Partial results (`lefttosolve/partial/`): reductions #1225 (Erdős 1129 lower bound), #1227 (Erdős 1132),
@@ -66,7 +65,7 @@ Partial results (`lefttosolve/partial/`): reductions #1225 (Erdős 1129 lower bo
 bound, H2), #1367 (Erdős 1132, H2), #2534 (Erdős 1164, H1), #4614 (Erdős 599, H1 of dk8827's #2099),
 #4781 (Erdős 1186, H1 of dk8827's #3051).
 
-`lefttosolve/AXIOMS.txt` is the output of `lefttosolve/scripts/check.sh` on all 23 archived files.
+`lefttosolve/AXIOMS.txt` is the output of `lefttosolve/scripts/check.sh` on all 22 archived files.
 
 ## Building
 
