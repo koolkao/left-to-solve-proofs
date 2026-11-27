@@ -21,4 +21,5 @@ abstract: >-
   matrices of all orders 4k ≤ 664, the Erdős–Rado relation 𝔠 → (ω + n, 4)³, results on Lebesgue
   constants of interpolation nodes (Erdős Problems 1129 and 1130), Erdős Problem 1044 in degrees 1
   and 2, and the weak Kahn–Kalai theorem (MathOverflow 10799). The proofs were written by Claude Code agents
-  directed by the author, who reviewed the work and is responsible for it.
+  directed by the author, who reviewed the work and is responsible for it. Palomar-ready ports are in
+  the companion repository left-to-solve-palomar.
