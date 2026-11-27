@@ -1,0 +1,14 @@
+# Archival build of the merged Left to Solve proofs, exactly as they were checked upstream:
+# Lean v4.33.1, Mathlib 0df444a, formal-conjectures 9097e2f (the commit pinned by Left to Solve).
+name = "left_to_solve_archive"
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+rev = "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+
+# Merged reductions, copied here under the module names the Left to Solve checker gives them
+# (`OMAReductions.R_<id with non-alphanumerics replaced by _>`). `scripts/prepare.sh` creates them.
+[[lean_lib]]
+name = "OMAReductions"
+globs = ["OMAReductions.+"]
