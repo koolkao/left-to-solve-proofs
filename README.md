@@ -2,7 +2,7 @@
 
 Lean 4 proofs of statements from
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures) that Ming-Chih Kao
-(GitHub `koolkao`, Stanford University) submitted to
+(GitHub `koolkao`) submitted to
 [Left to Solve](https://github.com/GuillaumeBAUD-coder/open-math-agents) and that were merged there,
 kept exactly as merged. Ming-Chih Kao licenses his contributions
 under the Apache License 2.0 (see `LICENSE` and `NOTICE`); the statements remain under
